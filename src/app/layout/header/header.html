@@ -1,0 +1,40 @@
+
+<header class="bg-white shadow-sm px-6 py-3 flex items-center justify-between sticky top-0 z-50">
+  
+  <!-- Left: Logo -->
+  <div class="flex items-center gap-3">
+    <div class="text-xl font-bold text-indigo-600">Bachat Bazar</div>
+  </div>
+
+  <!-- Right Section -->
+  <div class="flex items-center gap-6">
+
+    <!-- Navigation Links -->
+    <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-gray-600">
+      <a class="hover:text-indigo-600 transition">Home</a>
+      <a class="hover:text-indigo-600 transition">Terms & Conditions</a>
+    </nav>
+
+    <!-- Logout Button -->
+    <button class="bg-red-500 text-white px-3 py-1.5 rounded-lg text-sm hover:bg-red-600 transition">
+      Logout
+    </button>
+
+    <!-- Profile Dropdown -->
+    <div class="relative group">
+      <img
+        src="https://i.pravatar.cc/40"
+        class="w-9 h-9 rounded-full cursor-pointer border"
+      />
+
+      <!-- Dropdown Menu -->
+      <div class="absolute right-0 mt-2 w-44 bg-white rounded-xl shadow-lg opacity-0 invisible group-hover:visible group-hover:opacity-100 transition-all duration-200">
+        <a class="block px-4 py-2 text-sm hover:bg-gray-100">My Profile</a>
+        <a class="block px-4 py-2 text-sm hover:bg-gray-100">Account Settings</a>
+        <hr />
+        <a class="block px-4 py-2 text-sm text-red-500 hover:bg-gray-100">Logout</a>
+      </div>
+    </div>
+
+  </div>
+</header>

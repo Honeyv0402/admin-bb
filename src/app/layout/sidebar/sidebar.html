@@ -1,0 +1,61 @@
+<aside class="h-screen bg-white shadow-lg transition-all duration-300 flex flex-col"
+       [class.w-64]="!isCollapsed"
+       [class.w-20]="isCollapsed">
+
+  <!-- Top: Logo + Toggle -->
+  <div class="flex items-center justify-between p-4">
+    <span class="font-bold text-lg text-indigo-600" *ngIf="!isCollapsed">
+    Hey, Admin
+    </span>
+
+    <button (click)="toggleSidebar()" class="text-gray-600 text-xl">
+      ☰
+    </button>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="flex-1 mt-4 space-y-2 px-2">
+
+    <!-- Dashboard -->
+    <a routerLink="/admin/dashboard"
+       routerLinkActive="bg-indigo-100 text-indigo-600"
+       class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-100 transition">
+      <span class="text-lg">📊</span>
+      <span *ngIf="!isCollapsed">Dashboard</span>
+    </a>
+
+    <!-- Users -->
+    <a routerLink="/admin/users"
+       routerLinkActive="bg-indigo-100 text-indigo-600"
+       class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-100 transition">
+      <span class="text-lg">👤</span>
+      <span *ngIf="!isCollapsed">Users List</span>
+    </a>
+
+    <!-- Merchants -->
+    <a routerLink="/admin/merchants"
+       routerLinkActive="bg-indigo-100 text-indigo-600"
+       class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-100 transition">
+      <span class="text-lg">🏪</span>
+      <span *ngIf="!isCollapsed">Merchant List</span>
+    </a>
+
+    <!-- Analytics -->
+    <a routerLink="/admin/analytics"
+       routerLinkActive="bg-indigo-100 text-indigo-600"
+       class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-100 transition">
+      <span class="text-lg">📈</span>
+      <span *ngIf="!isCollapsed">Analytics</span>
+    </a>
+
+    <!-- Settings -->
+    <a routerLink="/admin/settings"
+       routerLinkActive="bg-indigo-100 text-indigo-600"
+       class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-100 transition">
+      <span class="text-lg">⚙️</span>
+      <span *ngIf="!isCollapsed">Settings</span>
+    </a>
+
+  </nav>
+
+</aside>
